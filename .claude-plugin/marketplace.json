@@ -493,6 +493,214 @@
         "./testing/testing-tool-evaluator.md",
         "./testing/testing-workflow-optimizer.md"
       ]
+    },
+    {
+      "name": "frontend-design",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/skills.git",
+        "path": "skills/frontend-design"
+      },
+      "description": "Anthropic's frontend design skill",
+      "skills": [
+        "."
+      ]
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "source": {
+        "source": "github",
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill"
+      }
+    },
+    {
+      "name": "stitch-build",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/google-labs-code/stitch-skills.git",
+        "path": "plugins/stitch-build"
+      },
+      "description": "Google Stitch: turn designs into code",
+      "strict": false,
+      "skills": [
+        "./skills/react-components",
+        "./skills/react-native",
+        "./skills/react-vite-dashboard",
+        "./skills/remotion",
+        "./skills/shadcn-ui"
+      ]
+    },
+    {
+      "name": "stitch-design",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/google-labs-code/stitch-skills.git",
+        "path": "plugins/stitch-design"
+      },
+      "description": "Google Stitch: design screens",
+      "strict": false,
+      "skills": [
+        "./skills/code-to-design",
+        "./skills/extract-design-md",
+        "./skills/extract-static-html",
+        "./skills/generate-design",
+        "./skills/manage-design-system",
+        "./skills/upload-to-stitch"
+      ]
+    },
+    {
+      "name": "stitch-utilities",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/google-labs-code/stitch-skills.git",
+        "path": "plugins/stitch-utilities"
+      },
+      "description": "Google Stitch utilities",
+      "strict": false,
+      "skills": [
+        "./skills/design-md",
+        "./skills/enhance-prompt",
+        "./skills/site-md",
+        "./skills/stitch-loop",
+        "./skills/taste-design"
+      ]
+    },
+    {
+      "name": "astryx",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/meta/astryx.git",
+        "path": "plugins/astryx"
+      }
+    },
+    {
+      "name": "agent-browser",
+      "source": {
+        "source": "github",
+        "repo": "vercel-labs/agent-browser"
+      },
+      "description": "Open, screenshot and click through your site",
+      "strict": false,
+      "skills": [
+        "./skills/agent-browser"
+      ]
+    },
+    {
+      "name": "impeccable",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/pbakaus/impeccable.git",
+        "path": "plugin"
+      }
+    },
+    {
+      "name": "hallmark",
+      "source": {
+        "source": "github",
+        "repo": "Nutlope/hallmark"
+      }
+    },
+    {
+      "name": "taste-skill",
+      "source": {
+        "source": "github",
+        "repo": "Leonxlnx/taste-skill"
+      },
+      "description": "Art direction so pages stop looking generic",
+      "skills": [
+        "./skills/taste-skill"
+      ]
+    },
+    {
+      "name": "emil-kowalski-skills",
+      "source": {
+        "source": "github",
+        "repo": "emilkowalski/skills"
+      }
+    },
+    {
+      "name": "gsap-skills",
+      "source": {
+        "source": "github",
+        "repo": "greensock/gsap-skills"
+      }
+    },
+    {
+      "name": "shadcn-ui",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/shadcn-ui/ui.git",
+        "path": "skills"
+      },
+      "description": "shadcn/ui component skills",
+      "skills": [
+        "./shadcn",
+        "./migrate-radix-to-base"
+      ]
+    },
+    {
+      "name": "21st-magic",
+      "source": {
+        "source": "github",
+        "repo": "21st-dev/magic-mcp"
+      }
+    },
+    {
+      "name": "magic-ui",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/magicuidesign/magicui.git",
+        "path": "skills"
+      },
+      "description": "Magic UI animated components",
+      "skills": [
+        "./magic-ui"
+      ]
+    },
+    {
+      "name": "website-cloner",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/JCodesMore/ai-website-cloner-template.git",
+        "path": ".agents/skills"
+      },
+      "description": "Clone any website design",
+      "skills": [
+        "./clone-website"
+      ]
+    },
+    {
+      "name": "openmotion",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/nexu-io/openmotion.git",
+        "path": "skills"
+      },
+      "description": "Reference video to editable motion graphics",
+      "skills": [
+        "./openmotion",
+        "./openmotion-design",
+        "./openmotion-director",
+        "./openmotion-game",
+        "./openmotion-media",
+        "./openmotion-production",
+        "./openmotion-recreate",
+        "./openmotion-template-to-video",
+        "./openmotion-video-to-template"
+      ]
+    },
+    {
+      "name": "hairline",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/lucasmarkes/hairline.git",
+        "path": "skills"
+      },
+      "description": "Cursor-following line figures",
+      "skills": [
+        "./hairline-adopt",
+        "./hairline-create"
+      ]
     }
   ]
 }
