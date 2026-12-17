@@ -815,6 +815,19 @@
         "./agents/comment-sicko.md",
         "./agents/poteto-agent.md"
       ]
+    },
+    {
+      "name": "scrapling",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/D4Vinci/Scrapling.git",
+        "path": "agent-skill/Scrapling-Skill"
+      },
+      "description": "Scrapling: self-hosted web scraping (HTTP, stealth browsers, spiders, adaptive parsing)",
+      "strict": false,
+      "skills": [
+        "."
+      ]
     }
   ]
 }
