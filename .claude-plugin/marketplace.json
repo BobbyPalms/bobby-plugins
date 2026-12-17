@@ -76,9 +76,8 @@
     {
       "name": "rea",
       "source": {
-        "source": "npm",
-        "package": "rea-agents",
-        "version": "7.1.0"
+        "source": "github",
+        "repo": "BobbyPalms/rea-plugin"
       },
       "description": "Reverse engineer anything with agents"
     },
@@ -827,6 +826,70 @@
       "strict": false,
       "skills": [
         "."
+      ]
+    },
+    {
+      "name": "claude-game-studios",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Donchitos/Claude-Code-Game-Studios.git",
+        "path": ".claude"
+      },
+      "description": "Claude Code Game Studios: 49 game-dev agents and 78 skills (design, prototype, build, QA, release)",
+      "strict": false,
+      "skills": [
+        "./skills"
+      ],
+      "agents": [
+        "./agents/accessibility-specialist.md",
+        "./agents/ai-programmer.md",
+        "./agents/analytics-engineer.md",
+        "./agents/art-director.md",
+        "./agents/audio-director.md",
+        "./agents/community-manager.md",
+        "./agents/creative-director.md",
+        "./agents/devops-engineer.md",
+        "./agents/economy-designer.md",
+        "./agents/engine-programmer.md",
+        "./agents/game-designer.md",
+        "./agents/gameplay-programmer.md",
+        "./agents/godot-csharp-specialist.md",
+        "./agents/godot-gdextension-specialist.md",
+        "./agents/godot-gdscript-specialist.md",
+        "./agents/godot-shader-specialist.md",
+        "./agents/godot-specialist.md",
+        "./agents/lead-programmer.md",
+        "./agents/level-designer.md",
+        "./agents/live-ops-designer.md",
+        "./agents/localization-lead.md",
+        "./agents/narrative-director.md",
+        "./agents/network-programmer.md",
+        "./agents/performance-analyst.md",
+        "./agents/producer.md",
+        "./agents/prototyper.md",
+        "./agents/qa-lead.md",
+        "./agents/qa-tester.md",
+        "./agents/release-manager.md",
+        "./agents/security-engineer.md",
+        "./agents/sound-designer.md",
+        "./agents/systems-designer.md",
+        "./agents/technical-artist.md",
+        "./agents/technical-director.md",
+        "./agents/tools-programmer.md",
+        "./agents/ue-blueprint-specialist.md",
+        "./agents/ue-gas-specialist.md",
+        "./agents/ue-replication-specialist.md",
+        "./agents/ue-umg-specialist.md",
+        "./agents/ui-programmer.md",
+        "./agents/unity-addressables-specialist.md",
+        "./agents/unity-dots-specialist.md",
+        "./agents/unity-shader-specialist.md",
+        "./agents/unity-specialist.md",
+        "./agents/unity-ui-specialist.md",
+        "./agents/unreal-specialist.md",
+        "./agents/ux-designer.md",
+        "./agents/world-builder.md",
+        "./agents/writer.md"
       ]
     }
   ]
