@@ -76,10 +76,26 @@
     {
       "name": "rea",
       "source": {
-        "source": "github",
-        "repo": "BobbyPalms/rea-plugin"
+        "source": "git-subdir",
+        "url": "https://github.com/BobbyPalms/rea-plugin.git",
+        "path": "skills"
       },
-      "description": "Reverse engineer anything with agents"
+      "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "version": "7.1.0-lite.1",
+      "strict": false,
+      "skills": [
+        "./reverse-engineer-anything"
+      ],
+      "mcpServers": {
+        "rea": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "rea-agents@7.1.0",
+            "mcp"
+          ]
+        }
+      }
     },
     {
       "name": "claude-seo",
