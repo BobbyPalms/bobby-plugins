@@ -786,6 +786,18 @@
       "skills": [
         "."
       ]
+    },
+    {
+      "name": "web-motion-stack",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/BobbyPalms/bobby-plugins.git",
+        "path": "plugins/web-motion-stack"
+      },
+      "description": "Default web motion stack: Lenis, GSAP, Vanta, React Bits",
+      "skills": [
+        "."
+      ]
     }
   ]
 }
