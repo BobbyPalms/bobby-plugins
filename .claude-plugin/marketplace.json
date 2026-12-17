@@ -731,6 +731,61 @@
         "repo": "addyosmani/agent-skills"
       },
       "description": "Addy Osmani's engineering skills: spec, plan, build, verify, review, ship"
+    },
+    {
+      "name": "antialgorithm",
+      "source": {
+        "source": "github",
+        "repo": "mankidev/antialgorithm"
+      },
+      "description": "Skips the average first idea for something that stands out"
+    },
+    {
+      "name": "scrolltide-ai-studio",
+      "source": {
+        "source": "github",
+        "repo": "scrolltide/ai-studio-skill"
+      },
+      "description": "Websites that move as you scroll"
+    },
+    {
+      "name": "visualize",
+      "source": {
+        "source": "github",
+        "repo": "Aaryan1524/Visualize"
+      },
+      "description": "One line to a step-through 3D visual explanation with voice",
+      "strict": false,
+      "skills": [
+        "./"
+      ]
+    },
+    {
+      "name": "claude-shorts",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/fahniazz/claude-shorts-skills.git",
+        "path": "skills"
+      },
+      "description": "3D cartoon story Shorts with voiceover and captions",
+      "skills": [
+        "./captions",
+        "./cartoon-3d-short",
+        "./minecraft-shorts",
+        "./minecraft-story"
+      ]
+    },
+    {
+      "name": "sprite-stacking",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/danielwh2/sprite-stacking.git",
+        "path": "skills/sprite-stacking"
+      },
+      "description": "Pixel art views into spinnable fake-3D sprites",
+      "skills": [
+        "."
+      ]
     }
   ]
 }
