@@ -701,6 +701,28 @@
         "./hairline-adopt",
         "./hairline-create"
       ]
+    },
+    {
+      "name": "motion",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/motiondivision/ai-kit.git",
+        "path": "plugins/motion"
+      },
+      "description": "Motion AI Kit: animation skill, reviewer agent and docs MCP",
+      "strict": false,
+      "skills": [
+        "./skills/motion"
+      ],
+      "agents": [
+        "./agents/motion-reviewer.md"
+      ],
+      "mcpServers": {
+        "motion": {
+          "type": "http",
+          "url": "https://mcp.motion.dev"
+        }
+      }
     }
   ]
 }
