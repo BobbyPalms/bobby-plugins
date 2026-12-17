@@ -576,13 +576,13 @@
     {
       "name": "agent-browser",
       "source": {
-        "source": "github",
-        "repo": "vercel-labs/agent-browser"
+        "source": "git-subdir",
+        "url": "https://github.com/vercel-labs/agent-browser.git",
+        "path": "skills/agent-browser"
       },
       "description": "Open, screenshot and click through your site",
-      "strict": false,
       "skills": [
-        "./skills/agent-browser"
+        "."
       ]
     },
     {
