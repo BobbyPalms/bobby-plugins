@@ -723,6 +723,14 @@
           "url": "https://mcp.motion.dev"
         }
       }
+    },
+    {
+      "name": "agent-skills",
+      "source": {
+        "source": "github",
+        "repo": "addyosmani/agent-skills"
+      },
+      "description": "Addy Osmani's engineering skills: spec, plan, build, verify, review, ship"
     }
   ]
 }
