@@ -798,6 +798,23 @@
       "skills": [
         "."
       ]
+    },
+    {
+      "name": "pstack",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/cursor/plugins.git",
+        "path": "pstack"
+      },
+      "description": "pstack: rigorous agent workflows, less but higher-quality code",
+      "strict": false,
+      "skills": [
+        "./skills"
+      ],
+      "agents": [
+        "./agents/comment-sicko.md",
+        "./agents/poteto-agent.md"
+      ]
     }
   ]
 }
